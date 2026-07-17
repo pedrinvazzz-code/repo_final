@@ -49,4 +49,4 @@ Encapsulamento • Propriedades • Membros estáticos • Herança • Classes 
 
 ---
 
-📫 Encontre meus outros projetos de dados em [github.com/seu-usuario](https://github.com/seu-usuario)
+📫 Encontre meus outros projetos de dados em [github.com/pedrinvazzz-code](https://github.com/pedrinvazzz-code)
